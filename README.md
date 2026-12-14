@@ -2,7 +2,7 @@
 
 Welcome to my personal portfolio repository! This website showcases my professional background as a **Data Engineer & Applied AI Engineer**, bridging 8+ years of logistics operations expertise with modern data architectures, automated pipelines, interactive dashboards, and agentic AI solutions.
 
-🔗 **Live Website:** [https://azbayou.github.io/profile](https://azbayou.github.io/profile)
+🔗 **Live Website:** [https://azbayou.github.io/profile](https://azbayou.github.io/profile) | [https://bay.is-a.dev](https://bay.is-a.dev)
 
 ---
 
